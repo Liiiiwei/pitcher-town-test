@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E1｜第一份自動更新儀表板｜投手小鎮教材</title>
+<style>body{max-width:900px;margin:0 auto;padding:24px;font:17px/1.85 system-ui,sans-serif;color:#292524;background:#fffdf7}h1{font-size:1.7rem}h2{margin-top:2em;font-size:1.35rem}h3,h4{font-size:1.15rem}a{color:#075985}p{white-space:pre-wrap;overflow-wrap:anywhere}.table-scroll{overflow-x:auto}table{border-collapse:collapse;min-width:100%;margin:16px 0}th,td{border:1px solid #d6d3d1;padding:10px;text-align:left;min-width:100px}th{background:#fef3c7}pre{white-space:pre-wrap;background:#f5f5f4;padding:16px}code{overflow-wrap:anywhere}hr{border:0;border-top:1px solid #d6d3d1;margin:32px 0}blockquote{margin:16px 0;padding:4px 16px;background:#fef9e7;border:1px solid #fcd34d;border-radius:8px}blockquote p{margin:8px 0}@media print{body{max-width:none;padding:0}.download{display:none}}</style>
+</head><body><main>
+<p class="download"><a href="e1.md" download>下載可編輯教材原稿</a> · 可使用瀏覽器列印另存 PDF</p>
+<h1>E1｜第一份自動更新儀表板</h1>
+<p><code>選修作業 ｜ 🟢 模擬數據可完成 ｜ 對應 選修 第 1–4 集 ｜ Part 1</code></p>
+<p><strong>目標</strong>：走完「備料 → 接資料 → 拉圖表」全流程，做出一份有三種圖＋兩個控制項、能自動更新的儀表板。</p>
+<p><strong>預估時間</strong>：2–3 小時。</p>
+<p><strong>繳交內容</strong></p>
+<p>1. <strong>備三樣</strong>（選修 第 2 集）：寫下這份報表的資料源、一句話目標（例：「老闆想看每月 ROAS 有沒有達標」）、欄位清單——模板已經把欄位列好，你逐一標上<strong>維度（綠）或指標（藍）</strong>（選修 第 3 集，分不清就問「這欄能加起來嗎？」）。</p>
+<p>2. <strong>接資料</strong>：把數據 CSV 匯入 Google Sheets，整理後在 Data Studio（lookerstudio.google.com）新增「Google 試算表」資料源接進來。</p>
+<p>3. <strong>拉三種圖</strong>（選修 第 4 集）：</p>
+<p>   - 一排 3–4 張<strong>計分卡</strong>：花費、購買（轉換）、CPA、ROAS——CPA、ROAS 不能直接加總，也不要用「平均」（每天的 CPA 平均起來不等於整段期間的 CPA），要新增計算欄位：CPA＝花費總和 ÷ 購買總和，ROAS＝轉換價值總和 ÷ 花費總和。</p>
+<p>   - 一張<strong>時間序列折線圖</strong>：維度＝日期、指標＝花費（可加第二指標設右軸）。</p>
+<p>   - 一張<strong>表格</strong>：維度＝廣告組合（或活動名稱）、指標＝花費、購買、CPA、ROAS，按 ROAS 排序。</p>
+<p>4. <strong>加兩個控制項</strong>：報表最上方放<strong>日期範圍控制項</strong>＋一個<strong>下拉篩選器</strong>（控制欄位選廣告組合／活動名稱）。</p>
+<p>5. 跑模板裡的 5 項自查表逐項打勾：三種圖表都有、日期欄是日期格式、日期範圍和下拉篩選器能用、小計列已刪掉、CPA 與 ROAS 用計算欄位（整理自選修第 4 集講義的自我檢查清單，打勾這一份就好）。</p>
+<p><strong>兩種學員路徑</strong></p>
+<p>- 有真實產品：從廣告管理員匯出 CSV（分項選「天」＋「行銷活動」）貼進 Sheet，走同一套流程。</p>
+<p>- 沒有產品：用模擬數據包 數據 05（它有「廣告組合」欄，表格和篩選器才有維度能用）。匯入 Sheets 後做兩個整理動作：這份 CSV 已經從欄位標題開始了，匯入後刪掉小計列，再把「Day1–Day7」改成真實日期（例：從 2026/06/01 開始逐日往下填），欄位格式設成日期——<strong>折線圖要吃「日期」型別才會動</strong>。</p>
+<p><strong>雲端工具</strong>：模擬數據 CSV ＋ Google Sheets ＋ Data Studio ＋ Google 文件（模板）（全部免費，不用付費連接器）。</p>
+<p><strong>評分重點</strong>：欄位的維度/指標標對；三種圖各自回答對的問題（總量／趨勢／比較），不是全部用表格；比率指標（CPA/ROAS）用計算欄位算，沒有被加總或平均。</p>
+<p><strong>常見踩坑</strong>：日期欄還是文字（Day1）導致折線圖拉不出來；忘了日期範圍控制項；一頁塞十幾張圖。</p>
+<p><strong>繳交格式</strong>：一份 Google 文件：報表分享連結（檢視權限，給不了連結就貼整頁截圖 1 張）＋ 備三樣清單（含維度/指標標記）＋ 5 項自查表打勾。</p>
+<hr>
+<h2>繳交說明</h2>
+<p><strong>建立副本</strong>：<a href="https://docs.google.com/document/d/1RfRvD74WAynM8h-t3B0Hv6HIq359w9Qm2lGwZDMiwUo/copy">開啟 E1 模板並建立副本</a></p>
+<p>1. 點上面的連結，按「建立副本」（或開啟後左上「檔案 → 建立副本」），檔名改成「E1_你的暱稱」。</p>
+<p>2. 報表分享連結貼在第 1 段（報表本身的權限也要改成檢視者），再填備三樣和自查表。</p>
+<p>3. 右上「共用」→ 一般存取權改「知道連結的任何人」→ 角色選「檢視者」。</p>
+<p>4. 把這份文件的連結貼回投手小鎮這份作業頁繳交。</p>
+<p>所有品牌、數據和情境都是教學模擬用的，不含真實學員資料。</p>
+</main></body></html>

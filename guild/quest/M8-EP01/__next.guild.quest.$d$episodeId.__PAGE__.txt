@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[43435,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js","/pitcher-town-test/_next/static/chunks/0e1.t5xpraajc.js"],"QuestRunner"]
+3:I[21741,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"episodeId":"M8-EP01"}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/0e1.t5xpraajc.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZJl4IOwGNSKLBsghPk6OV"}
+5:null
