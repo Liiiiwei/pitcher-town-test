@@ -1,5 +1,0 @@
-1:"$Sreact.fragment"
-2:I[30884,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js"],"default"]
-3:I[23993,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js"],"default"]
-4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"mbNp1zhpKeeRaT7U6tnxq"}

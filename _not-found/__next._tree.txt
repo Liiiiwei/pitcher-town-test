@@ -1,2 +1,4 @@
-:HL["/pitcher-town-test/_next/static/chunks/002oh9tcdrx5l.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"mbNp1zhpKeeRaT7U6tnxq"}
+:HL["/pitcher-town-test/_next/static/chunks/3h0eyzwq75n3t.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"sffKtbkXvnHglZ3xqDOGF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
