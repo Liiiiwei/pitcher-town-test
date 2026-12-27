@@ -1,4 +1,4 @@
-:HL["/pitcher-town-test/_next/static/chunks/0ikyk3awlw248.css","style"]
+:HL["/pitcher-town-test/_next/static/chunks/002oh9tcdrx5l.css","style"]
 :HL["/pitcher-town-test/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/pitcher-town-test/_next/static/media/fusion_pixel_12px_proportional_zh_tw-s.p.0i44omt.9ad-z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"guild","param":null,"prefetchHints":0,"slots":{"children":{"name":"quest","param":null,"prefetchHints":0,"slots":{"children":{"name":"episodeId","param":{"type":"d","key":"M3-EP01","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"ZJl4IOwGNSKLBsghPk6OV"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"guild","param":null,"prefetchHints":0,"slots":{"children":{"name":"quest","param":null,"prefetchHints":0,"slots":{"children":{"name":"episodeId","param":{"type":"d","key":"M3-EP01","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"mbNp1zhpKeeRaT7U6tnxq"}

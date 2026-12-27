@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[12394,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js"],"ClientPageRoot"]
-3:I[5960,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js","/pitcher-town-test/_next/static/chunks/07xg_mx_dojg~.js"],"default"]
-6:I[21741,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js"],"OutletBoundary"]
+2:I[32672,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js"],"ClientPageRoot"]
+3:I[522,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js","/pitcher-town-test/_next/static/chunks/0br4ya6jh9hmz.js"],"default"]
+6:I[912,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/07xg_mx_dojg~.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZJl4IOwGNSKLBsghPk6OV"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/0br4ya6jh9hmz.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"mbNp1zhpKeeRaT7U6tnxq"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null

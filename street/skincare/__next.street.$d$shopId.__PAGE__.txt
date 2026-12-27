@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"$Sreact.suspense"
-3:I[49653,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js","/pitcher-town-test/_next/static/chunks/01gbtlr~jzkw~.js"],"LoadingScreen"]
-4:I[47742,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js","/pitcher-town-test/_next/static/chunks/01gbtlr~jzkw~.js"],"ShopScreen"]
-5:I[21741,["/pitcher-town-test/_next/static/chunks/0h8x7twycippd.js","/pitcher-town-test/_next/static/chunks/16yvw8g~9~1vl.js","/pitcher-town-test/_next/static/chunks/05vfgq1vc7ns6.js"],"OutletBoundary"]
-0:{"rsc":["$","$1","c",{"children":[["$","$2",null,{"fallback":["$","$L3",null,{}],"children":["$","$L4",null,{"shopId":"skincare"}]}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/01gbtlr~jzkw~.js","async":true}]],["$","$L5",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZJl4IOwGNSKLBsghPk6OV"}
+3:I[21394,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js","/pitcher-town-test/_next/static/chunks/151.ywgml0d7u.js"],"LoadingScreen"]
+4:I[74456,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js","/pitcher-town-test/_next/static/chunks/151.ywgml0d7u.js"],"ShopScreen"]
+5:I[912,["/pitcher-town-test/_next/static/chunks/0fkkmmoia1haf.js","/pitcher-town-test/_next/static/chunks/008~3f0m17qr~.js","/pitcher-town-test/_next/static/chunks/0-p.ye2o6t.4k.js"],"OutletBoundary"]
+0:{"rsc":["$","$1","c",{"children":[["$","$2",null,{"fallback":["$","$L3",null,{}],"children":["$","$L4",null,{"shopId":"skincare"}]}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/151.ywgml0d7u.js","async":true}]],["$","$L5",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"mbNp1zhpKeeRaT7U6tnxq"}
 6:null
