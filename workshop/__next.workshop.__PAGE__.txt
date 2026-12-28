@@ -1,10 +1,10 @@
 2:"$Sreact.fragment"
 3:"/pitcher-town-test/_next/static/chunks/3k-1hpy-9rige.js"
-4:"/pitcher-town-test/_next/static/chunks/3v02rncvk2aeg.js"
+4:"/pitcher-town-test/_next/static/chunks/0tqwqsfikdo17.js"
 5:I[39756,["$3","$4"],"default"]
 6:I[37457,["$3","$4"],"default"]
 b:"$Sreact.suspense"
-c:"/pitcher-town-test/_next/static/chunks/3uzy3pnmpz6f_.js"
+c:"/pitcher-town-test/_next/static/chunks/036v8gb9wdic_.js"
 d:I[84443,["$3","$4","$c"],"LoadingScreen"]
 e:I[73262,["$3","$4","$c"],"WorkshopScreen"]
 f:I[97367,["$3","$4"],"OutletBoundary"]
@@ -16,9 +16,9 @@ f:I[97367,["$3","$4"],"OutletBoundary"]
 8:X
 8:C
 9:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$b",null,{"fallback":["$","$Ld",null,{}],"children":["$","$Le",null,{}]}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/3uzy3pnmpz6f_.js","async":true}]],["$","$Lf",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$b",null,{"fallback":["$","$Ld",null,{}],"children":["$","$Le",null,{}]}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/036v8gb9wdic_.js","async":true}]],["$","$Lf",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
 1:[["children",{"s":"workshop","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B2545"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工作坊闖關｜投手小鎮"}],["$","meta","1",{"name":"description","content":"Meta 廣告投放實戰課的學習小鎮：看課做小測驗、打卡提問、幫店家解問題、交作業，一路升上投手總監。"}],["$","link","2",{"rel":"icon","href":"/pitcher-town-test/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"gUsIB6pISjMUvf0vYGjIz"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B2545"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工作坊闖關｜投手小鎮"}],["$","meta","1",{"name":"description","content":"Meta 廣告投放實戰課的學習小鎮：看課做小測驗、打卡提問、幫店家解問題、交作業，一路升上投手總監。"}],["$","link","2",{"rel":"icon","href":"/pitcher-town-test/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"601vAVEc56ecsabMhpZMC"}
 10:null
 18:true
 9:300
