@@ -1,6 +1,6 @@
 2:"$Sreact.fragment"
 3:"/pitcher-town-test/_next/static/chunks/3k-1hpy-9rige.js"
-4:"/pitcher-town-test/_next/static/chunks/40jzjphkwmw_o.js"
+4:"/pitcher-town-test/_next/static/chunks/3v02rncvk2aeg.js"
 5:I[47257,["$3","$4"],"ClientPageRoot"]
 6:"/pitcher-town-test/_next/static/chunks/12jbvbb3ixcap.js"
 7:I[31713,["$3","$4","$6"],"default"]
@@ -13,7 +13,7 @@ f:"ViewportBoundary"
 13:I[27201,["$3","$4"],"IconMark"]
 e:X
 1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L5",null,{"Component":"$7","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@8","$@9"]}}],[["$","script","script-0",{"src":"/pitcher-town-test/_next/static/chunks/12jbvbb3ixcap.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$e"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B2545"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"投手小鎮"}],["$","meta","1",{"name":"description","content":"Meta 廣告投放實戰課的學習小鎮：看課做小測驗、打卡提問、幫店家解問題、交作業，一路升上投手總監。"}],["$","link","2",{"rel":"icon","href":"/pitcher-town-test/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L13","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$e"}},"u":"$@15","b":"qO-Z0MGx7XqNB9UUDP-GB"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B2545"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"投手小鎮"}],["$","meta","1",{"name":"description","content":"Meta 廣告投放實戰課的學習小鎮：看課做小測驗、打卡提問、幫店家解問題、交作業，一路升上投手總監。"}],["$","link","2",{"rel":"icon","href":"/pitcher-town-test/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L13","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$e"}},"u":"$@15","b":"gUsIB6pISjMUvf0vYGjIz"}
 8:{}
 9:"$1:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 c:null
